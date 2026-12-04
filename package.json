@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "test": "mocha",
-    "coverage": "c8 mocha"
+    "coverage": "c8 --all --exclude=src/.internal/** --exclude=test/** mocha"
   },
   "author": "",
   "license": "MIT",
@@ -19,13 +19,9 @@
   },
   "c8":{
     "reporter": [ "text", "lcov" ],
-    "all": true,
     "lines": 80,
     "functions": 80,
     "branches": 75,
-    "statements": 80,
-    "include": [
-      "src/clamp.js"
-    ]
+    "statements": 80
   }
 }
