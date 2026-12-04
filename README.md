@@ -2,8 +2,7 @@
 
 ## Purpose of this repository
 
-This is a project template for students participating in Software Testing course
-at Tampere University.
+Test repo for figuring out what's wrong with the CI Pipeline
 
 The repository only contains the source code that is under testing, `package.json` skeleton
 and LICENSE file.
